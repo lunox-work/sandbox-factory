@@ -55,7 +55,7 @@ RUN npx turbo run build --filter=@sandbox-factory/web
 
 # ---- runtime ---------------------------------------------------------------
 # The built app is static files; nothing from the Node image needs to ship.
-FROM nginx:1.29-alpine@sha256:5616878291a2eed594aee8db4dade5878cf7edcb475e59193904b198d9b830de AS runtime
+FROM nginx:1.31-alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae AS runtime
 
 COPY --from=build /repo/apps/web/dist /usr/share/nginx/html
 COPY apps/web/nginx.conf /etc/nginx/templates/default.conf.template
