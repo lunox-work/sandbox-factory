@@ -40,13 +40,13 @@
   },
   "devDependencies": {
     "@hono/node-server": "^2.1.8",
-    "@playwright/test": "1.65.1",
-    "@swc/core": "1.16.22",
-    "dependency-cruiser": "18.9.0",
+    "@playwright/test": "1.65.2",
+    "@swc/core": "1.16.30",
+    "dependency-cruiser": "18.9.1",
     "hono": "^4.13.21",
     "husky": "^9.1.7",
-    "prettier": "^3.10.1",
-    "turbo": "^2.11.13",
+    "prettier": "^3.10.2",
+    "turbo": "^2.11.14",
     "typescript": "^7.0.2"
   },
   "keywords": [
