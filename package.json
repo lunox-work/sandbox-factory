@@ -40,14 +40,14 @@
   },
   "devDependencies": {
     "@hono/node-server": "^2.1.8",
-    "@playwright/test": "1.65.1",
-    "@swc/core": "1.16.22",
-    "dependency-cruiser": "18.9.0",
+    "@playwright/test": "1.66.1",
+    "@swc/core": "1.16.32",
+    "dependency-cruiser": "18.9.1",
     "hono": "^4.13.21",
     "husky": "^9.1.7",
-    "prettier": "^3.10.1",
-    "turbo": "^2.11.13",
-    "typescript": "^7.0.2"
+    "prettier": "^3.10.3",
+    "turbo": "^2.11.17",
+    "typescript": "^7.1.2"
   },
   "keywords": [
     "sandbox-factory",
