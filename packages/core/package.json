@@ -37,10 +37,10 @@
   "devDependencies": {
     "@sandbox-factory/coverage": "*",
     "@sandbox-factory/tsconfig": "*",
-    "@types/node": "^26.6.7",
-    "acorn": "^8.19.0",
+    "@types/node": "^26.6.12",
+    "acorn": "^8.19.2",
     "fast-check": "^4.11.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "keywords": [
     "sandbox-factory",
